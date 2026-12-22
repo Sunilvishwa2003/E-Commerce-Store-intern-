@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.playwright-mcp/
+*.db*
+*.log
+*.zip
+sheet.png
+.env*
